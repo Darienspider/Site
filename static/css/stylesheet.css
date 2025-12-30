@@ -1,0 +1,21 @@
+footer {background-color: green;}
+
+.main_footer {
+    height: 300px;
+    width: 100%;
+  
+    background-color: aqua ;
+    bottom:0;
+    position: fixed;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.footer_section {
+    height: 100%;
+    width:33%;
+    background-color: red;
+}
+
+
+
