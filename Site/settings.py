@@ -120,3 +120,6 @@ USE_TZ = True
 STATIC_URL = 'static/'
 STATICFILES_DIRS = [os.path.join(BASE_DIR, 'static')] # Additional directories for static files
 STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles') # Directory for collected static files
+MEDIA_URL = '/media/'
+MEDIA_ROOT = BASE_DIR / 'media'
+
