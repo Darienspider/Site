@@ -1,6 +1,7 @@
 from django.db import models
 from uuid import uuid4
 from django.utils.text import slugify
+import datetime
 import os
 
 def custom_filename (instance, filename):
@@ -26,3 +27,4 @@ class Product(models.Model):
     name = models.TextField(max_length=1024)
     price = models.FloatField()
     image = models.ImageField(upload_to=custom_filename)
+    created = models.DateTimeField(default=datetime.datetime.now(), editable= False)
