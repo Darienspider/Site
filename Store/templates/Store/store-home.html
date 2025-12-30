@@ -1,10 +1,14 @@
 {% extends 'home.html' %}
-
+        {% load static %}
+        <link rel="stylesheet" href="{% static 'css/stylesheet.css' %}">
 
 {% block content %}
     {% for product in available %}
     <p> {{product.name}} </p>
-    <p> {{product.created}} </p>
+    <p> {{product.created}} </p>   
+    <p> {{product.updated}} </p>
+    <img src="{{product.image.url }}" class="product_image">
+
     {% endfor %}
 
 
