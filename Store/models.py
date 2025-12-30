@@ -20,11 +20,10 @@ def custom_filename (instance, filename):
     # Store inside media/store/products/
     return os.path.join("Store", "Products", final_filename)
 
-
-
 # Create your models here.
 class Product(models.Model):
     name = models.TextField(max_length=1024)
     price = models.FloatField()
     image = models.ImageField(upload_to=custom_filename)
     created = models.DateTimeField(default=datetime.datetime.now(), editable= False)
+    updated = models.DateTimeField(auto_now=True)

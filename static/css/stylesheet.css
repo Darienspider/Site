@@ -1,3 +1,6 @@
+body{
+    background-color: #1c2331;
+}
 footer {background-color: green;}
 
 .main_footer {
@@ -17,5 +20,9 @@ footer {background-color: green;}
     background-color: red;
 }
 
+.product_image {
+    height: 400px;
+    width:400px;
+}
 
 
